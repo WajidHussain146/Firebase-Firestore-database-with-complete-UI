@@ -1,0 +1,4 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+#quotes-list .list-group-item { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.quote-text { flex: 1 1 auto; margin-right:10px; }
+.quote-actions { flex: 0 0 auto; }
